@@ -3,122 +3,122 @@
   "chunks": [
     {
       "index": 0,
-      "path": "builds/768ae8d016e5085fce3a52ce8ea72e9fbe146572-46606961880-1/part-0000.bin",
-      "sha256": "bc33ff125d28c11066e5f84a412aae12fe11ffacb47503e5e0d8ea2b8e2d44f3",
+      "path": "builds/d178d84170b0efa1bb9fd09f62eff0a6cf08a143-46746031727-1/part-0000.bin",
+      "sha256": "aac2849a9e5f123437fc089fe0104440d6293f2384633dc66cb981157d6425fd",
       "size": 4194304
     },
     {
       "index": 1,
-      "path": "builds/768ae8d016e5085fce3a52ce8ea72e9fbe146572-46606961880-1/part-0001.bin",
-      "sha256": "f4f24471607591b63cce57f6a1a130b95f535559959c5c93a121f7eaaba112cd",
+      "path": "builds/d178d84170b0efa1bb9fd09f62eff0a6cf08a143-46746031727-1/part-0001.bin",
+      "sha256": "cb8c5e5185b525ac03924cb1395d3d118ce3a6862c15d74a9e6c7d10e6832e6e",
       "size": 4194304
     },
     {
       "index": 2,
-      "path": "builds/768ae8d016e5085fce3a52ce8ea72e9fbe146572-46606961880-1/part-0002.bin",
-      "sha256": "a12063688978a5d1355625141229568389e0585df07d8b77ec1584adeb90695b",
+      "path": "builds/d178d84170b0efa1bb9fd09f62eff0a6cf08a143-46746031727-1/part-0002.bin",
+      "sha256": "ba31ee44a21818270d02fb36a273691c15c21e6ad954cea2142af9df13c72bb2",
       "size": 4194304
     },
     {
       "index": 3,
-      "path": "builds/768ae8d016e5085fce3a52ce8ea72e9fbe146572-46606961880-1/part-0003.bin",
-      "sha256": "cf92686e13666f3b8960175800ace9743737a393f38528696df71986ed57c00f",
+      "path": "builds/d178d84170b0efa1bb9fd09f62eff0a6cf08a143-46746031727-1/part-0003.bin",
+      "sha256": "670de9e6658f1a2f870f250edc3345cd0fb1bdf552d0c475a97f72d0ab3004b9",
       "size": 4194304
     },
     {
       "index": 4,
-      "path": "builds/768ae8d016e5085fce3a52ce8ea72e9fbe146572-46606961880-1/part-0004.bin",
-      "sha256": "1c6baae59440a61b66dd0b5f8092a74e3abca46667228588e7d6d93e15777abd",
+      "path": "builds/d178d84170b0efa1bb9fd09f62eff0a6cf08a143-46746031727-1/part-0004.bin",
+      "sha256": "59ddb4771aa7221ff54559d2711c00474484ccabf74b9333e603cbd1e3de5266",
       "size": 4194304
     },
     {
       "index": 5,
-      "path": "builds/768ae8d016e5085fce3a52ce8ea72e9fbe146572-46606961880-1/part-0005.bin",
-      "sha256": "2b9762c8791c4bb48d0af131a7874cbfc48dcd2887de976a2bb2333e22c520c2",
+      "path": "builds/d178d84170b0efa1bb9fd09f62eff0a6cf08a143-46746031727-1/part-0005.bin",
+      "sha256": "2caa1620ec1721fe5ff4f830ad1412d3ff649b5aad01c5ce1818e28581fb0040",
       "size": 4194304
     },
     {
       "index": 6,
-      "path": "builds/768ae8d016e5085fce3a52ce8ea72e9fbe146572-46606961880-1/part-0006.bin",
-      "sha256": "edefbc1ce89de7f6477910791e0d72737a219715ec499198e25d4ad251100a28",
+      "path": "builds/d178d84170b0efa1bb9fd09f62eff0a6cf08a143-46746031727-1/part-0006.bin",
+      "sha256": "089c72a0c1216280c8193f76e6e8c4463127b2328af9f424ff215a9d460f141d",
       "size": 4194304
     },
     {
       "index": 7,
-      "path": "builds/768ae8d016e5085fce3a52ce8ea72e9fbe146572-46606961880-1/part-0007.bin",
-      "sha256": "b33ff7ecfdce49d43fa32741eac0364aefb68fc7e76bda1ef9f4713f995e54f9",
+      "path": "builds/d178d84170b0efa1bb9fd09f62eff0a6cf08a143-46746031727-1/part-0007.bin",
+      "sha256": "6bbe558de66b4fe101274b399750eba3ce754253f049f8965a44055fa71fe18a",
       "size": 4194304
     },
     {
       "index": 8,
-      "path": "builds/768ae8d016e5085fce3a52ce8ea72e9fbe146572-46606961880-1/part-0008.bin",
-      "sha256": "731b3d36dd72a75799c1861ee0157fc1ea245883a65f7954bffbbd213b09c20c",
+      "path": "builds/d178d84170b0efa1bb9fd09f62eff0a6cf08a143-46746031727-1/part-0008.bin",
+      "sha256": "07e7dca2ddf6d82f7811efb6e6ce8a8086253cb8056d5c9a82e088bf62160cc7",
       "size": 4194304
     },
     {
       "index": 9,
-      "path": "builds/768ae8d016e5085fce3a52ce8ea72e9fbe146572-46606961880-1/part-0009.bin",
-      "sha256": "c43834d67cfbcbbb46e779301f55a7316a7c1c1fb132c1e263f0503a66bdb714",
+      "path": "builds/d178d84170b0efa1bb9fd09f62eff0a6cf08a143-46746031727-1/part-0009.bin",
+      "sha256": "b5ff7334e8846711b32e2b9e09ce67f9fcc0e4e13ed1662f8ad9d7963e53d76a",
       "size": 4194304
     },
     {
       "index": 10,
-      "path": "builds/768ae8d016e5085fce3a52ce8ea72e9fbe146572-46606961880-1/part-0010.bin",
-      "sha256": "f2b3dd022b0f3a0cb84838acbcdc509a18669b8bf35d8e0706b362027503cdf4",
+      "path": "builds/d178d84170b0efa1bb9fd09f62eff0a6cf08a143-46746031727-1/part-0010.bin",
+      "sha256": "792ebd645dd3bd3ac7c967d4165d963e97bd32c2ee4a38f0970ecd0ac652b5da",
       "size": 4194304
     },
     {
       "index": 11,
-      "path": "builds/768ae8d016e5085fce3a52ce8ea72e9fbe146572-46606961880-1/part-0011.bin",
-      "sha256": "a136f0c5c83dbc7cfec7ec36b10b69d7d9edfb771b9135ab6b44670b19d7550e",
+      "path": "builds/d178d84170b0efa1bb9fd09f62eff0a6cf08a143-46746031727-1/part-0011.bin",
+      "sha256": "3d6532f929e0d4330dde50120a80a07d8365a8f652e1fbc63f7dc8e070e2dd3a",
       "size": 4194304
     },
     {
       "index": 12,
-      "path": "builds/768ae8d016e5085fce3a52ce8ea72e9fbe146572-46606961880-1/part-0012.bin",
-      "sha256": "023d68364e085e292dff7f0da202cb4ac7ef4d3d559840723aa9d696444c3c53",
+      "path": "builds/d178d84170b0efa1bb9fd09f62eff0a6cf08a143-46746031727-1/part-0012.bin",
+      "sha256": "79f53234a0e8ca9be9e3f8c5741df118b5b08e402267576d33925e1cb3414fc5",
       "size": 4194304
     },
     {
       "index": 13,
-      "path": "builds/768ae8d016e5085fce3a52ce8ea72e9fbe146572-46606961880-1/part-0013.bin",
-      "sha256": "b30d6e48e653fff2465961a9d183d07583c9969e185772f5feab60b854bc9b40",
+      "path": "builds/d178d84170b0efa1bb9fd09f62eff0a6cf08a143-46746031727-1/part-0013.bin",
+      "sha256": "11907c776a9703abd3f21d01744a72833ee4b662b847c8e5dfe436bbd854a3c7",
       "size": 4194304
     },
     {
       "index": 14,
-      "path": "builds/768ae8d016e5085fce3a52ce8ea72e9fbe146572-46606961880-1/part-0014.bin",
-      "sha256": "6c3617f3decd3f0f6b241b16a4cebbfecda2661963e1e522839b00853ba7cb62",
+      "path": "builds/d178d84170b0efa1bb9fd09f62eff0a6cf08a143-46746031727-1/part-0014.bin",
+      "sha256": "247dc156506f4734e247c55b563494d0daae6d839d5ce4746e473fd774195be8",
       "size": 4194304
     },
     {
       "index": 15,
-      "path": "builds/768ae8d016e5085fce3a52ce8ea72e9fbe146572-46606961880-1/part-0015.bin",
-      "sha256": "4c6f4377f328d52b5774c3ab408e96fe294e82c2cb9d60138d15676a4955546a",
+      "path": "builds/d178d84170b0efa1bb9fd09f62eff0a6cf08a143-46746031727-1/part-0015.bin",
+      "sha256": "f3b65a746f0386745ff71e352d566a58cadde7b9592c1538386c9cea2ad06457",
       "size": 4194304
     },
     {
       "index": 16,
-      "path": "builds/768ae8d016e5085fce3a52ce8ea72e9fbe146572-46606961880-1/part-0016.bin",
-      "sha256": "de382a26459fb607a36317dc7b2e020900281d3b357220154f1abe1cb97ac052",
+      "path": "builds/d178d84170b0efa1bb9fd09f62eff0a6cf08a143-46746031727-1/part-0016.bin",
+      "sha256": "f917e465477f886ee1accacf3bc124e4d303212d0ab2a44ddd33f0d48b5df79a",
       "size": 4194304
     },
     {
       "index": 17,
-      "path": "builds/768ae8d016e5085fce3a52ce8ea72e9fbe146572-46606961880-1/part-0017.bin",
-      "sha256": "308607804132d6ee743d2578eb3c9f8130feae9e5e9598d4a0ff865c6f842360",
-      "size": 1866794
+      "path": "builds/d178d84170b0efa1bb9fd09f62eff0a6cf08a143-46746031727-1/part-0017.bin",
+      "sha256": "acb2ee45f2833b0eb9b548684acd6266f69151e291a5daf0dfb7cb9bfa114a7d",
+      "size": 1883178
     }
   ],
   "core_version": "1.0.49.4",
-  "file": "EasyMiner-M-v0.0.6-b32.apk",
+  "file": "EasyMiner-M-v0.0.5-b38.apk",
   "package": "net.easyminer.m.palbyte.testnet",
   "project": "EasyMiner-M",
   "run_attempt": "1",
-  "run_id": "46606961880",
+  "run_id": "46746031727",
   "schema": 1,
-  "sha256": "72b8fa128603ac1e8d20e7bf26c77382b2ac89e64798d27973a7b50fe384664a",
-  "size": 73169962,
-  "source_commit": "768ae8d016e5085fce3a52ce8ea72e9fbe146572",
-  "version": "0.0.6"
+  "sha256": "db169ec6a4ae1df9405f972815ae1ec725573946a8292b0a2fb62b9e8af7cbce",
+  "size": 73186346,
+  "source_commit": "d178d84170b0efa1bb9fd09f62eff0a6cf08a143",
+  "version": "0.0.5"
 }
